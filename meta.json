@@ -1,7 +1,11 @@
 {
- "gerado_em": "2026-12-06 16:12",
- "itens": 3950,
- "atas": 538,
+ "gerado_em": "2026-12-06 17:14",
+ "itens": 7668,
+ "atas": 724,
+ "por_fonte": {
+  "Compras.gov.br": 930,
+  "PNCP": 6738
+ },
  "ufs": [
   "AL",
   "AM",
@@ -29,6 +33,7 @@
   "SP",
   "TO"
  ],
- "bytes": 1940480,
+ "bytes": 5692416,
+ "esquema": 2,
  "pedacos": 1
 }
